@@ -1,0 +1,96 @@
+[
+  {
+    "_id": "item-1787733525135",
+    "title": "Xây dựng nền tảng",
+    "category": "Development",
+    "status": "In Progress",
+    "priority": "Medium",
+    "value": 1000,
+    "assignee": "Nguyễn Đình Hoài",
+    "dueDate": "2026-08-30",
+    "description": "",
+    "createdAt": "2026-08-26T15:38:45.135+07:00",
+    "updatedAt": "2026-08-26T15:38:45.135+07:00"
+  },
+  {
+    "_id": "item-1787733352786",
+    "title": "Xây dựng REST API với Node js ",
+    "category": "Development",
+    "status": "In Progress",
+    "priority": "Medium",
+    "value": 1000,
+    "assignee": "Nguyễn Đình Hoài",
+    "dueDate": "2026-08-30",
+    "description": "",
+    "createdAt": "2026-08-26T15:35:52.786+07:00",
+    "updatedAt": "2026-08-26T15:35:52.786+07:00"
+  },
+  {
+    "_id": "item-1787733223101",
+    "title": "Xây dựng nền tảng Node js",
+    "category": "Design",
+    "status": "Completed",
+    "priority": "Medium",
+    "value": 1000,
+    "assignee": "Nguyễn Đình Hoài",
+    "dueDate": "2026-03-01",
+    "description": "",
+    "createdAt": "2026-08-26T15:33:43.101+07:00",
+    "updatedAt": "2026-08-26T15:33:43.101+07:00"
+  },
+  {
+    "_id": "item-1",
+    "title": "Kế hoạch triển khai Marketing sản phẩm",
+    "category": "Marketing",
+    "status": "In Progress",
+    "priority": "Low",
+    "value": 1200,
+    "assignee": "Nguyễn Marketing",
+    "dueDate": "2026-09-15",
+    "description": "Chiến dịch quảng bá ra mắt phiên bản mới trên đa nền tảng mạng xã hội và email marketing."
+  },
+  {
+    "_id": "item-2",
+    "title": "Thiết kế giao diện UI/UX App Mobile",
+    "category": "Design",
+    "status": "Completed",
+    "priority": "High",
+    "value": 1500,
+    "assignee": "Trần Designer",
+    "dueDate": "2026-08-20",
+    "description": "Hoàn thiện toàn bộ Figma prototype và design system cho ứng dụng di động."
+  },
+  {
+    "_id": "item-3",
+    "title": "Phát triển REST API với Node.js & Express",
+    "category": "Development",
+    "status": "Completed",
+    "priority": "Urgent",
+    "value": 2000,
+    "assignee": "Lê Backend",
+    "dueDate": "2026-08-25",
+    "description": "Xây dựng kiến trúc microservices và xác thực JWT token cho hệ thống."
+  },
+  {
+    "_id": "item-4",
+    "title": "Tối ưu hóa truy vấn MongoDB Database",
+    "category": "Development",
+    "status": "In Progress",
+    "priority": "High",
+    "value": 700,
+    "assignee": "Phạm DBA",
+    "dueDate": "2026-09-01",
+    "description": "Thiết lập Indexing và Aggregate pipeline để giảm tải thời gian truy xuất dữ liệu."
+  },
+  {
+    "_id": "item-5",
+    "title": "Khảo sát ý kiến người dùng thử nghiệm",
+    "category": "Research",
+    "status": "Pending",
+    "priority": "Medium",
+    "value": 0,
+    "assignee": "Hoàng QA",
+    "dueDate": "2026-09-10",
+    "description": "Thu thập phản hồi từ 50 khách hàng đầu tiên về trải nghiệm giao diện người dùng."
+  }
+]
